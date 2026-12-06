@@ -1,0 +1,4 @@
+domain,n,best_fixed,fixed_ndcg,oracle_all,oracle_no_rank1
+pony,112,ce_minilm6_k100,0.1914,0.2741,0.2688
+psychology,101,poolfile,0.3615,0.4958,0.4539
+biology,103,poolfile,0.4556,0.5863,0.5616
